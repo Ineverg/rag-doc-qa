@@ -1,0 +1,9 @@
+[project]
+name = "rag-doc-qa"
+version = "0.1.0"
+description = "Local RAG document question answering"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["rag_doc_qa*"]

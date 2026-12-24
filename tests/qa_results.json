@@ -1,0 +1,1902 @@
+{
+  "ran_at": "2026-12-24 14:16:22 +0800",
+  "timezone": "Asia/Shanghai",
+  "ingest": {
+    "sources": [
+      "qinghe-library.md",
+      "qinghe-library.pdf",
+      "qinghe-workshop.md"
+    ],
+    "page_count": 3,
+    "chunk_count": 21
+  },
+  "total": 32,
+  "hits": 28,
+  "misses": 4,
+  "results": [
+    {
+      "id": "Q01",
+      "split": "in_doc",
+      "question": "青禾社区图书室在哪里？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "青禾社区图书室位于青禾路 18 号一层。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "score": 0.8157,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.8157,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "score": 0.7565,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.8157,
+          "overlap": 0.6667,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.8157,
+          "overlap": 0.6667,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.7565,
+          "overlap": 0.5556,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:1",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6325,
+          "overlap": 0.6667,
+          "text": "# 青禾社区图书室服务手册\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "split": "in_doc",
+      "question": "图书室工作日几点开放？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "青禾社区图书室工作日开放时间为 9:00 到 20:30。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "score": 0.7265,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.7265,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7265,
+          "overlap": 0.5556,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7265,
+          "overlap": 0.5556,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.547,
+          "overlap": 0.1111,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.547,
+          "overlap": 0.1111,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "split": "in_doc",
+      "question": "图书室哪一天闭馆？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "青禾社区图书室每周一闭馆整理书架，法定节假日按门口告示执行。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "score": 0.5902,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.5902,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5902,
+          "overlap": 0.4286,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5902,
+          "overlap": 0.4286,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5174,
+          "overlap": 0.1429,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5174,
+          "overlap": 0.1429,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "split": "in_doc",
+      "question": "办理借阅证要带什么证件？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "办理借阅证需要携带本人身份证。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "score": 0.7244,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "score": 0.7244,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "score": 0.5505,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7244,
+          "overlap": 0.4444,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7244,
+          "overlap": 0.4444,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5505,
+          "overlap": 0.2222,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5505,
+          "overlap": 0.2222,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "split": "in_doc",
+      "question": "借阅证工本费是多少？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "借阅证工本费为 10 元。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "score": 0.7087,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "score": 0.7087,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7087,
+          "overlap": 0.7143,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7087,
+          "overlap": 0.7143,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6123,
+          "overlap": 0.1429,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6123,
+          "overlap": 0.1429,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "split": "in_doc",
+      "question": "每位读者最多能借几本书？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "每位读者最多能借 5 册图书。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "score": 0.6936,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "score": 0.6936,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6936,
+          "overlap": 0.5,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6936,
+          "overlap": 0.5,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4677,
+          "overlap": 0.0,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4677,
+          "overlap": 0.1,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "split": "in_doc",
+      "question": "图书借期是多少天？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "图书借期是21天。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "score": 0.7896,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "score": 0.7896,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7896,
+          "overlap": 0.3333,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7896,
+          "overlap": 0.3333,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.596,
+          "overlap": 0.1667,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:5",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.596,
+          "overlap": 0.1667,
+          "text": "## 逾期与损坏\n\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "split": "in_doc",
+      "question": "逾期一天每册罚多少钱？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "逾期一天每册罚 0.2 元",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:5",
+          "score": 0.7301,
+          "text": "## 逾期与损坏\n\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "score": 0.7301,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:5",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7301,
+          "overlap": 0.375,
+          "text": "## 逾期与损坏\n\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7301,
+          "overlap": 0.375,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5838,
+          "overlap": 0.0,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5838,
+          "overlap": 0.0,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "split": "in_doc",
+      "question": "讨论间最多可以坐几个人？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "讨论间最多容纳 6 人。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "score": 0.6309,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "score": 0.6309,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6309,
+          "overlap": 0.4444,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6309,
+          "overlap": 0.4444,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4638,
+          "overlap": 0.1111,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4638,
+          "overlap": 0.1111,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "split": "in_doc",
+      "question": "图书室服务台电话是多少？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "0571-8600-1218",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "score": 0.6515,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "score": 0.6515,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6515,
+          "overlap": 0.4444,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6515,
+          "overlap": 0.4444,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6076,
+          "overlap": 0.1111,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6076,
+          "overlap": 0.1111,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "split": "in_doc",
+      "question": "现在的值班负责人是谁？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "根据检索到的资料：\n当前值班负责人是林澄。（引用：qinghe-library.md · 片段 qinghe-library.md:p0:8）",
+      "generator": "extractive-fallback",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "score": 0.5407,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "score": 0.5407,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5407,
+          "overlap": 0.5556,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5407,
+          "overlap": 0.5556,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4102,
+          "overlap": 0.0,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4102,
+          "overlap": 0.0,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "split": "in_doc",
+      "question": "青禾夜读每周几举办？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "根据检索到的资料：\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。（引用：qinghe-library.md · 片段 qinghe-library.md:p0:7）",
+      "generator": "extractive-fallback",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "score": 0.7776,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "score": 0.7776,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.6488,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7776,
+          "overlap": 0.625,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7776,
+          "overlap": 0.625,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6488,
+          "overlap": 0.25,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6488,
+          "overlap": 0.25,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "split": "in_doc",
+      "question": "手作坊在哪一号？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "score": 0.653,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "score": 0.5649,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.653,
+          "overlap": 0.3333,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5649,
+          "overlap": 0.3333,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4479,
+          "overlap": 0.0,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4479,
+          "overlap": 0.0,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "split": "in_doc",
+      "question": "基础陶艺课材料费多少？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "score": 0.7734,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:4",
+          "score": 0.5206,
+          "text": "## 取消规则\n\n开课前 24 小时以外取消，材料费全额退还。开课前 24 小时以内取消，退还材料费的 50%。无故缺席不退费。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.7734,
+          "overlap": 0.75,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:4",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5206,
+          "overlap": 0.25,
+          "text": "## 取消规则\n\n开课前 24 小时以外取消，材料费全额退还。开课前 24 小时以内取消，退还材料费的 50%。无故缺席不退费。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4419,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4419,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "split": "in_doc",
+      "question": "木工体验课每期限几人？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "根据检索到的资料：\n木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。（引用：qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3）\n未满 12 岁不能单独参加木工体验课。（引用：qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3）",
+      "generator": "extractive-fallback",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "score": 0.7574,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.7574,
+          "overlap": 0.7778,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:5",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5483,
+          "overlap": 0.1111,
+          "text": "## 安全\n\n进入木工区必须佩戴护目镜。陶艺区禁止携带外食。紧急联系人是周予安，电话 0571-8600-3340。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5352,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5352,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "split": "in_doc",
+      "question": "手作坊紧急联系人是谁？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "紧急联系人是周予安，电话 0571-8600-3340。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "score": 0.5172,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "score": 0.5131,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:5",
+          "score": 0.4721,
+          "text": "## 安全\n\n进入木工区必须佩戴护目镜。陶艺区禁止携带外食。紧急联系人是周予安，电话 0571-8600-3340。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5172,
+          "overlap": 0.2222,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5131,
+          "overlap": 0.2222,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:5",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.4721,
+          "overlap": 0.5556,
+          "text": "## 安全\n\n进入木工区必须佩戴护目镜。陶艺区禁止携带外食。紧急联系人是周予安，电话 0571-8600-3340。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4721,
+          "overlap": 0.2222,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "split": "out_of_doc",
+      "question": "今天杭州天气怎么样？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "score": 0.3522,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "score": 0.3522,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "score": 0.326,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.3522,
+          "overlap": 0.0,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3522,
+          "overlap": 0.0,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.326,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.326,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "split": "out_of_doc",
+      "question": "比特币现在价格是多少？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "score": 0.362,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "score": 0.362,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "score": 0.3575,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.362,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.362,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3575,
+          "overlap": 0.0,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:5",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.3575,
+          "overlap": 0.0,
+          "text": "## 逾期与损坏\n\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "split": "out_of_doc",
+      "question": "郭磊的本科毕业设计题目是什么？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "score": 0.4945,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:1",
+          "score": 0.489,
+          "text": "# 青禾社区图书室服务手册\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:1",
+          "score": 0.489,
+          "text": "# 青禾社区图书室服务手册\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.4945,
+          "overlap": 0.0,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:1",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.489,
+          "overlap": 0.0,
+          "text": "# 青禾社区图书室服务手册\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:1",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.489,
+          "overlap": 0.0,
+          "text": "# 青禾社区图书室服务手册\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3735,
+          "overlap": 0.0,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "split": "out_of_doc",
+      "question": "YOLO 目标检测怎么训练？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "score": 0.4433,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "score": 0.4433,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:1",
+          "score": 0.3948,
+          "text": "# 青禾社区图书室服务手册\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4433,
+          "overlap": 0.0,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4433,
+          "overlap": 0.0,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:1",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3948,
+          "overlap": 0.0,
+          "text": "# 青禾社区图书室服务手册\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:1",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.3948,
+          "overlap": 0.0,
+          "text": "# 青禾社区图书室服务手册\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "split": "out_of_doc",
+      "question": "地球到月球的平均距离是多少公里？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "score": 0.3613,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "score": 0.3613,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "score": 0.3163,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.3613,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3613,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3163,
+          "overlap": 0.0,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.3163,
+          "overlap": 0.0,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "split": "out_of_doc",
+      "question": "怎么做红烧肉？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "score": 0.3193,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "score": 0.3192,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "score": 0.2632,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.3193,
+          "overlap": 0.0,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:1",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.3192,
+          "overlap": 0.0,
+          "text": "# 青禾社区手作坊须知\n\n本文是为本项目编写的示例文档，内容全部是虚构设定，只用于演示文档问答。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.2632,
+          "overlap": 0.0,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.2632,
+          "overlap": 0.0,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "split": "in_doc",
+      "question": "图书遗失后怎么赔偿？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "图书遗失按原价的 1.5 倍赔偿。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:5",
+          "score": 0.7009,
+          "text": "## 逾期与损坏\n\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "score": 0.7009,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "score": 0.5727,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:5",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.7009,
+          "overlap": 0.5714,
+          "text": "## 逾期与损坏\n\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:5",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.7009,
+          "overlap": 0.5714,
+          "text": "## 逾期与损坏\n图书逾期每天每册收取 0.2 元，单册逾期费上限为 10 元。图书遗失按原价的 1.5 倍赔偿；如\n果图书购买时间超过 8 年，按原价赔偿。污损但可修复的图书收取修复费 8 元。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5727,
+          "overlap": 0.2857,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5727,
+          "overlap": 0.2857,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "split": "in_doc",
+      "question": "未满多少岁不能单独参加木工体验课？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "未满12岁不能单独参加木工体验课。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "score": 0.7222,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.7222,
+          "overlap": 0.8571,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:5",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5036,
+          "overlap": 0.0714,
+          "text": "## 安全\n\n进入木工区必须佩戴护目镜。陶艺区禁止携带外食。紧急联系人是周予安，电话 0571-8600-3340。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4959,
+          "overlap": 0.0,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4959,
+          "overlap": 0.0,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "split": "in_doc_hard",
+      "question": "续借之后借期一共是多少天？",
+      "expect_refuse": false,
+      "hit": false,
+      "reason": "回答未包含预期关键词: 35",
+      "refused": false,
+      "answer": "续借后借期再延长 14 天。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "score": 0.711,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "score": 0.711,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.711,
+          "overlap": 0.3,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.711,
+          "overlap": 0.3,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4899,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4899,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "split": "in_doc_hard",
+      "question": "工作日晚上最晚几点还能在图书室？",
+      "expect_refuse": false,
+      "hit": false,
+      "reason": "文档内问题被拒答",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "extractive",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "score": 0.6169,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.6169,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6169,
+          "overlap": 0.2857,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6169,
+          "overlap": 0.2857,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5439,
+          "overlap": 0.0714,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5439,
+          "overlap": 0.0714,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "split": "in_doc_hard",
+      "question": "亲子绘本课面向多大的孩子？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "4 到 8 岁儿童",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "score": 0.6189,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "score": 0.6189,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.6189,
+          "overlap": 0.4545,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.6189,
+          "overlap": 0.4545,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.3771,
+          "overlap": 0.0,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3713,
+          "overlap": 0.0,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "split": "in_doc_hard",
+      "question": "开课前 12 小时取消手作课能退多少材料费？",
+      "expect_refuse": false,
+      "hit": false,
+      "reason": "回答未包含预期关键词: 50",
+      "refused": false,
+      "answer": "开课前 12 小时取消手作课，材料费全额退还。",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:4",
+          "score": 0.8504,
+          "text": "## 取消规则\n\n开课前 24 小时以外取消，材料费全额退还。开课前 24 小时以内取消，退还材料费的 50%。无故缺席不退费。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "score": 0.5841,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:4",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.8504,
+          "overlap": 0.4,
+          "text": "## 取消规则\n\n开课前 24 小时以外取消，材料费全额退还。开课前 24 小时以内取消，退还材料费的 50%。无故缺席不退费。"
+        },
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:3",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5841,
+          "overlap": 0.3333,
+          "text": "## 课程\n\n基础陶艺课每周六 14:00 开课，时长 90 分钟，每期限 8 人，材料费 35 元。木工体验课每周日 15:00 开课，时长 2 小时，每期限 6 人，材料费 48 元。未满 12 岁不能单独参加木工体验课。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5348,
+          "overlap": 0.0667,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5348,
+          "overlap": 0.0667,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "split": "in_doc_hard",
+      "question": "地方志可以带回家吗？",
+      "expect_refuse": false,
+      "hit": false,
+      "reason": "文档内问题被拒答",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "score": 0.4389,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "score": 0.4389,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "score": 0.4058,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:4",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4389,
+          "overlap": 0.2857,
+          "text": "## 借阅规则\n\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14 天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4389,
+          "overlap": 0.2857,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:3",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4058,
+          "overlap": 0.0,
+          "text": "## 办证规则\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读\n者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:3",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4058,
+          "overlap": 0.0,
+          "text": "## 办证规则\n\n办理借阅证需要携带本人身份证，并填写《青禾社区图书室借阅登记表》。未满 14 周岁的读者须由监护人陪同办理。借阅证工本费为 10 元，遗失补办同样收取 10 元。"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "split": "out_of_doc",
+      "question": "林澄的手机号是多少？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "score": 0.5966,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "score": 0.5966,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "score": 0.3947,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:8",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5966,
+          "overlap": 0.1429,
+          "text": "## 馆员与联系方式\n\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为 qinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:8",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5966,
+          "overlap": 0.1429,
+          "text": "## 馆员与联系方式\n当前值班负责人是林澄。服务台电话为 0571-8600-1218，电子邮箱为\nqinghe.library@example.com。读者意见可投入一层门口的蓝色意见箱，每周五下午由馆员统\n一查看。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:6",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.3947,
+          "overlap": 0.0,
+          "text": "## 空间预约\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内\n平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:6",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.3947,
+          "overlap": 0.0,
+          "text": "## 空间预约\n\n二层讨论间可预约，每次最长 2 小时，每天最多预约 1 次。预约需至少提前 1 天，通过馆内平板或电话 0571-8600-1218 办理。讨论间最多容纳 6 人。"
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "split": "out_of_doc",
+      "question": "图书室有没有咖啡卖？",
+      "expect_refuse": true,
+      "hit": true,
+      "reason": "拒答符合预期",
+      "refused": true,
+      "answer": "资料中没有找到足够依据，无法从已导入文档得到答案。",
+      "generator": "retrieval-gate",
+      "citations": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "score": 0.5346,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "score": 0.4865,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.4865,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-workshop.md · 片段 qinghe-workshop.md:p0:2",
+          "source": "qinghe-workshop.md",
+          "page": null,
+          "score": 0.5346,
+          "overlap": 0.25,
+          "text": "## 场地\n\n青禾社区手作坊位于青禾路 22 号二层，和图书室不是同一个门牌。手作坊只接待预约学员，不开放自由参观。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.4865,
+          "overlap": 0.25,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4865,
+          "overlap": 0.25,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:4",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.4389,
+          "overlap": 0.125,
+          "text": "## 借阅规则\n每位读者最多同时借阅 5 册图书，借期 21 天。到期前可以续借 1 次，续借后借期再延长 14\n天。工具书、地方志和当期期刊只可在馆内阅览，不办理外借。"
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "split": "in_doc_hard",
+      "question": "周末闭馆时间是几点？",
+      "expect_refuse": false,
+      "hit": true,
+      "reason": "命中",
+      "refused": false,
+      "answer": "周末闭馆时间为 10:00 到 18:00",
+      "generator": "local-qwen2.5-0.5b",
+      "citations": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "score": 0.5695,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "score": 0.5695,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        }
+      ],
+      "top_hits": [
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:2",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5695,
+          "overlap": 0.375,
+          "text": "## 开放时间\n\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为 10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:2",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5695,
+          "overlap": 0.375,
+          "text": "## 开放时间\n青禾社区图书室位于青禾路 18 号一层。工作日开放时间为 9:00 到 20:30，周末开放时间为\n10:00 到 18:00。每周一闭馆整理书架，法定节假日按门口告示执行。"
+        },
+        {
+          "location": "qinghe-library.pdf · 第 1 页 · 片段 qinghe-library.pdf:p1:7",
+          "source": "qinghe-library.pdf",
+          "page": 1,
+          "score": 0.5243,
+          "overlap": 0.0,
+          "text": "## 活动安排\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上\n午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        },
+        {
+          "location": "qinghe-library.md · 片段 qinghe-library.md:p0:7",
+          "source": "qinghe-library.md",
+          "page": null,
+          "score": 0.5243,
+          "overlap": 0.0,
+          "text": "## 活动安排\n\n每周三 19:00 在一层朗读角举办“青禾夜读”，每期限 20 人，现场报名。每月最后一个周六上午 10:00 举办亲子绘本课，面向 4 到 8 岁儿童，需提前在服务台登记。"
+        }
+      ]
+    }
+  ]
+}

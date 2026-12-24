@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAG 文档问答</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f1ea;
+      --card: #fffdf8;
+      --ink: #1f2933;
+      --muted: #5f6b76;
+      --line: #d9d1c3;
+      --accent: #1f6f5b;
+      --warn: #8a3b12;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p.lead { margin: 0 0 24px; color: var(--muted); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    label { display: block; font-weight: 600; margin-bottom: 8px; }
+    textarea, input[type="file"] {
+      width: 100%;
+      font: inherit;
+    }
+    textarea {
+      min-height: 96px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      resize: vertical;
+    }
+    .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: white;
+      font: inherit;
+      cursor: pointer;
+    }
+    button.secondary { background: #425466; }
+    #status, #answer, .cite { white-space: pre-wrap; }
+    .muted { color: var(--muted); }
+    .refused { color: var(--warn); font-weight: 600; }
+    .cite {
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>RAG 文档问答</h1>
+    <p class="lead">先检索资料片段，再生成回答。检索不到依据时，系统会明确说不知道。</p>
+
+    <section>
+      <label>当前索引</label>
+      <div id="status" class="muted">正在读取状态…</div>
+      <div class="row">
+        <button class="secondary" id="reloadSamples" type="button">重新导入示例文档</button>
+      </div>
+    </section>
+
+    <section>
+      <label for="files">导入 PDF / Markdown / TXT</label>
+      <input id="files" type="file" multiple accept=".pdf,.md,.txt" />
+      <div class="row">
+        <button id="uploadBtn" type="button">上传并建立索引</button>
+      </div>
+    </section>
+
+    <section>
+      <label for="question">提问</label>
+      <textarea id="question" placeholder="例如：图书室周末几点开门？"></textarea>
+      <div class="row">
+        <button id="askBtn" type="button">检索并回答</button>
+      </div>
+    </section>
+
+    <section>
+      <label>回答</label>
+      <div id="answer" class="muted">还没有提问。</div>
+      <div id="citations"></div>
+    </section>
+  </main>
+  <script>
+    const statusEl = document.getElementById("status");
+    const answerEl = document.getElementById("answer");
+    const citationsEl = document.getElementById("citations");
+
+    async function refreshStatus() {
+      const res = await fetch("/api/status");
+      const data = await res.json();
+      if (!data.ready) {
+        statusEl.textContent = "尚未建立索引。";
+        return;
+      }
+      statusEl.textContent = `已索引 ${data.chunk_count} 个片段，来源：${(data.sources || []).join("、") || "无"}`;
+    }
+
+    function renderResult(data) {
+      answerEl.className = data.refused ? "refused" : "";
+      answerEl.textContent = data.answer || "";
+      citationsEl.innerHTML = "";
+      (data.citations || []).forEach((item, index) => {
+        const block = document.createElement("div");
+        block.className = "cite";
+        block.textContent = `[${index + 1}] ${item.location}\n相似度 ${item.score}\n${item.text}`;
+        citationsEl.appendChild(block);
+      });
+    }
+
+    document.getElementById("askBtn").onclick = async () => {
+      const question = document.getElementById("question").value.trim();
+      if (!question) return;
+      answerEl.className = "muted";
+      answerEl.textContent = "正在检索…";
+      citationsEl.innerHTML = "";
+      const res = await fetch("/api/ask", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ question }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        answerEl.className = "refused";
+        answerEl.textContent = data.detail || "请求失败";
+        return;
+      }
+      renderResult(data);
+    };
+
+    document.getElementById("uploadBtn").onclick = async () => {
+      const files = document.getElementById("files").files;
+      if (!files.length) return;
+      const form = new FormData();
+      Array.from(files).forEach((file) => form.append("files", file));
+      statusEl.textContent = "正在导入…";
+      const res = await fetch("/api/upload", { method: "POST", body: form });
+      const data = await res.json();
+      statusEl.textContent = res.ok
+        ? `导入完成：${data.chunk_count} 个片段`
+        : (data.detail || "导入失败");
+      await refreshStatus();
+    };
+
+    document.getElementById("reloadSamples").onclick = async () => {
+      statusEl.textContent = "正在重新导入示例文档…";
+      const res = await fetch("/api/ingest-samples", { method: "POST" });
+      const data = await res.json();
+      statusEl.textContent = res.ok
+        ? `示例文档已导入：${data.chunk_count} 个片段`
+        : (data.detail || "导入失败");
+      await refreshStatus();
+    };
+
+    refreshStatus();
+  </script>
+</body>
+</html>
